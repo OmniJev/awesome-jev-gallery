@@ -8,11 +8,11 @@
 
 [![Website](https://img.shields.io/badge/website-omnijev.github.io-2F80ED?style=flat-square&logo=githubpages&logoColor=white)](https://omnijev.github.io/awesome-jev-gallery/)
 
-![Entries](https://img.shields.io/badge/entries-179-8A2BE2?style=flat-square&logo=bookstack&logoColor=white)
+![Entries](https://img.shields.io/badge/entries-180-8A2BE2?style=flat-square&logo=bookstack&logoColor=white)
 ![Papers](https://img.shields.io/badge/papers-28-B31B1B?style=flat-square&logo=arxiv&logoColor=white)
 ![Open source](https://img.shields.io/badge/open%20source-52-0EA5E9?style=flat-square&logo=huggingface&logoColor=white)
-![Benchmarks](https://img.shields.io/badge/benchmarks-37-F0545C?style=flat-square&logo=speedtest&logoColor=white)
-![With code](https://img.shields.io/badge/with%20code-134-181717?style=flat-square&logo=github&logoColor=white)
+![Benchmarks](https://img.shields.io/badge/benchmarks-38-F0545C?style=flat-square&logo=speedtest&logoColor=white)
+![With code](https://img.shields.io/badge/with%20code-135-181717?style=flat-square&logo=github&logoColor=white)
 ![Daily Papers](https://img.shields.io/badge/%F0%9F%A4%97%20daily%20papers-21-FFD21E?style=flat-square)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-10B981?style=flat-square&logo=creativecommons&logoColor=white)](LICENSE)
 
@@ -28,7 +28,7 @@
 - [⚡ System One & Jev](#-system-one--jev) (8)
 - [🧪 Open Source](#-open-source) (52)
 - [🔧 Built with Jev](#-built-with-jev) (44)
-- [📊 Benchmark & Leaderboard](#-benchmark--leaderboard) (38)
+- [📊 Benchmark & Leaderboard](#-benchmark--leaderboard) (39)
 - [📰 Commentary & Analysis](#-commentary--analysis) (8)
 - [🧬 The Shape Before Jev](#-the-shape-before-jev) (15)
 - [🧱 What Jev Is Sold Against](#-what-jev-is-sold-against) (9)
@@ -212,7 +212,7 @@ Benchmarks, leaderboards and independent tests of Jev, with the headline number 
 - [Jev is the fish at the poker table](https://backnotprop.com/blog/jev-poker/), Poker probe finding 15 to 30 point swings from relabelling the same hand, and 16 of 16 bets against a made flush. [![Website](https://img.shields.io/badge/Website-2EA44F?style=flat-square&logo=googlechrome&logoColor=white)](https://backnotprop.com/blog/jev-poker/)
 - [Jev judge call vs dimension scores](https://agentjournal.dev/blog/llm-judge-vs-feature-extraction/), One direct Jev question per row against 12 to 14 Jev-scored dimensions with fitted weights on three tasks: 0.9076 vs 0.8373 on Japanese NLI, but 25x the hard-benign false positives, 37.2% vs 1.5%. [![Website](https://img.shields.io/badge/Website-2EA44F?style=flat-square&logo=googlechrome&logoColor=white)](https://agentjournal.dev/blog/llm-judge-vs-feature-extraction/)
 - [Decision Model Leaderboard](https://github.com/huytieu/decision-model-leaderboard), Live head-to-head of Jev and three other decision models on 5 public datasets, scored on accuracy and calibration (Brier, ECE). [![Code](https://img.shields.io/github/stars/huytieu/decision-model-leaderboard?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/huytieu/decision-model-leaderboard) [![Website](https://img.shields.io/badge/Website-2EA44F?style=flat-square&logo=googlechrome&logoColor=white)](https://huytieu.github.io/decision-model-leaderboard/)
-- [DecisionX](https://github.com/jawadaminGOOG/DecisionX), Hardware- and engine-neutral systems benchmark for System-One decision models measuring p95 time to decision, decisions/sec/chip, and bundled-vs-isolated TVD exactness across 8 GPU/TPU accelerators (1,188 points) plus prefix-tree, agent-loop, and multimodal workloads (`W4–W6`). [![Code](https://img.shields.io/github/stars/jawadaminGOOG/DecisionX?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/jawadaminGOOG/DecisionX)
+- [DecisionX](https://github.com/jawadaminGOOG/DecisionX), Hardware- and engine-neutral systems benchmark for System One decision models: p95 time to decision, decisions per second per chip and probability drift from bundling questions, on 8 GPU and TPU accelerators, plus prefix-sharing, agent-loop and multimodal workloads. [![Code](https://img.shields.io/github/stars/jawadaminGOOG/DecisionX?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/jawadaminGOOG/DecisionX)
 
 ---
 
