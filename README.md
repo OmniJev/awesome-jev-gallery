@@ -8,11 +8,11 @@
 
 [![Website](https://img.shields.io/badge/website-omnijev.github.io-2F80ED?style=flat-square&logo=githubpages&logoColor=white)](https://omnijev.github.io/awesome-jev-gallery/)
 
-![Entries](https://img.shields.io/badge/entries-181-8A2BE2?style=flat-square&logo=bookstack&logoColor=white)
+![Entries](https://img.shields.io/badge/entries-182-8A2BE2?style=flat-square&logo=bookstack&logoColor=white)
 ![Papers](https://img.shields.io/badge/papers-28-B31B1B?style=flat-square&logo=arxiv&logoColor=white)
-![Open source](https://img.shields.io/badge/open%20source-53-0EA5E9?style=flat-square&logo=huggingface&logoColor=white)
+![Open source](https://img.shields.io/badge/open%20source-54-0EA5E9?style=flat-square&logo=huggingface&logoColor=white)
 ![Benchmarks](https://img.shields.io/badge/benchmarks-38-F0545C?style=flat-square&logo=speedtest&logoColor=white)
-![With code](https://img.shields.io/badge/with%20code-135-181717?style=flat-square&logo=github&logoColor=white)
+![With code](https://img.shields.io/badge/with%20code-136-181717?style=flat-square&logo=github&logoColor=white)
 ![Daily Papers](https://img.shields.io/badge/%F0%9F%A4%97%20daily%20papers-21-FFD21E?style=flat-square)
 [![License](https://img.shields.io/badge/license-CC%20BY%204.0-10B981?style=flat-square&logo=creativecommons&logoColor=white)](LICENSE)
 
@@ -26,7 +26,7 @@
 
 - [🔥 News](#-news)
 - [⚡ System One & Jev](#-system-one--jev) (8)
-- [🧪 Open Source](#-open-source) (53)
+- [🧪 Open Source](#-open-source) (54)
 - [🔧 Built with Jev](#-built-with-jev) (44)
 - [📊 Benchmark & Leaderboard](#-benchmark--leaderboard) (39)
 - [📰 Commentary & Analysis](#-commentary--analysis) (8)
@@ -117,6 +117,7 @@ Open weights and code that rebuild the System One shape from encoders, small dec
 - [VerdictAD](https://arxiv.org/abs/2611.02654), "VerdictAD: Few-Shot Anomaly Detection via Decision-Guided Refinement". [![arXiv](https://img.shields.io/badge/arXiv-2611.02654-B31B1B?style=flat-square)](https://arxiv.org/abs/2611.02654) [![Code](https://img.shields.io/github/stars/sgstq0811/VerdictAD-Jev-AD?style=flat-square&label=Code&logo=github)](https://github.com/sgstq0811/VerdictAD-Jev-AD)
 - [Valen](https://github.com/Valen-Team/Valen), Open multimodal System One models in five sizes (0.8B to 27B) that answer yes/no, choice, score and bbox questions about text, images and video in one forward pass; Apache-2.0 weights in native, ONNX and GGUF form, with training code. [![Code](https://img.shields.io/github/stars/Valen-Team/Valen?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/Valen-Team/Valen) [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-8B5CF6?style=flat-square)](https://huggingface.co/collections/Valen-Team/valen-decision-15)
 - [Inola Decider Open](https://huggingface.co/inola-ai/Inola-Decider-Open), Open-weight 3.8B decision model that returns calibrated answer probabilities in a single forward pass, without text generation; Apache-2.0. [![Model](https://img.shields.io/badge/%F0%9F%A4%97%20Model-8B5CF6?style=flat-square)](https://huggingface.co/inola-ai/Inola-Decider-Open)
+- [decision-cascade](https://github.com/slavabars/decision-cascade), Local typed decision engine for Noul/Choice/Score behind `/v1/systemone`, with a cheap-to-strong cascade and calibration tooling. [![Code](https://img.shields.io/github/stars/slavabars/decision-cascade?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/slavabars/decision-cascade)
 
 ---
 
@@ -168,9 +169,9 @@ Software that puts Jev inside something that runs: routers, agents, games and in
 - [s1kit](https://github.com/Eliot5566/s1kit), Python CLI that tests Jev and other `/v1/systemone` models side by side on your labelled cases, picks a per-question confidence cutoff for a target precision, and routes answers below it to the next model; ships an offline baseline and a GitHub Action. [![Code](https://img.shields.io/github/stars/Eliot5566/s1kit?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/Eliot5566/s1kit)
 - [Buddy Jev action](https://buddy.works/docs/integrations/typesafe), Pipeline action that asks Jev one typed question per run (score, choice or yes/no) and saves the answer in variables that later actions branch on.
 
----
 - [OnlyRead](https://github.com/onlyreadai/onlyread), Chrome extension that keeps AI agents read-only on the sites you pick: Jev judges whether each request would change data, and code blocks the ones that would. [![Code](https://img.shields.io/github/stars/onlyreadai/onlyread?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/onlyreadai/onlyread) [![Website](https://img.shields.io/badge/Website-2EA44F?style=flat-square&logo=googlechrome&logoColor=white)](https://onlyread.ai)
-- [decision-cascade](https://github.com/slavabars/decision-cascade), Local typed decision engine for Noul/Choice/Score behind `/v1/systemone`, with a cheap-to-strong cascade and calibration tooling. [![Code](https://img.shields.io/github/stars/slavabars/decision-cascade?style=flat-square&logo=github&label=stars)](https://github.com/slavabars/decision-cascade)
+
+---
 
 ## 📊 Benchmark & Leaderboard
 
