@@ -170,6 +170,7 @@ Software that puts Jev inside something that runs: routers, agents, games and in
 
 ---
 - [OnlyRead](https://github.com/onlyreadai/onlyread), Chrome extension that keeps AI agents read-only on the sites you pick: Jev judges whether each request would change data, and code blocks the ones that would. [![Code](https://img.shields.io/github/stars/onlyreadai/onlyread?style=flat-square&logo=github&label=Code&color=181717)](https://github.com/onlyreadai/onlyread) [![Website](https://img.shields.io/badge/Website-2EA44F?style=flat-square&logo=googlechrome&logoColor=white)](https://onlyread.ai)
+- [decision-cascade](https://github.com/slavabars/decision-cascade), Local typed decision engine for Noul/Choice/Score behind `/v1/systemone`, with a cheap-to-strong cascade and calibration tooling. [![Code](https://img.shields.io/github/stars/slavabars/decision-cascade?style=flat-square&logo=github&label=stars)](https://github.com/slavabars/decision-cascade)
 
 ## 📊 Benchmark & Leaderboard
 
